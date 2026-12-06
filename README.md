@@ -29,4 +29,4 @@ This is a classic **Snake Game** built with Flutter and Dart, allowing you to pl
 
 You can download the Android APK to play the game on your Android device.
 
-[Download APK](https://github.com/emil799/flutter_snake_game/releases/tag/v.1.0.0)
+[Download APK](https://github.com/emil799/Flutter-Snake-Game/releases/tag/v.1.0.0)
